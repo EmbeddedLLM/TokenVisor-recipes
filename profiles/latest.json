@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-11T06:23:44.421186+00:00",
+  "generated_at": "2026-12-12T06:21:21.817897+00:00",
   "vllm_version": "0.35.0",
-  "vllm_recipes_sha": "8eaeb5a",
+  "vllm_recipes_sha": "a899551",
   "accelerator_brands": {
     "h100": "nvidia",
     "h200": "nvidia",
