@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-14T06:32:52.809843+00:00",
+  "generated_at": "2026-12-15T06:23:44.664389+00:00",
   "vllm_version": "0.35.0",
-  "vllm_recipes_sha": "27e6f51",
+  "vllm_recipes_sha": "fbf4734",
   "accelerator_brands": {
     "h100": "nvidia",
     "h200": "nvidia",
@@ -49,6 +49,7 @@
     "ascend_950dt_8x": "huawei",
     "ascend_950pr_8x": "huawei",
     "bw1100": "hygon",
+    "bw1100_8x": "hygon",
     "810e": "zhenwu",
     "m890": "zhenwu",
     "rtxpro-6000-blackwell-server-edition": "nvidia"
@@ -67875,6 +67876,7 @@
       ]
     },
     "bw1100": {},
+    "bw1100_8x": {},
     "810e": {},
     "m890": {},
     "rtxpro-6000-blackwell-server-edition": {
