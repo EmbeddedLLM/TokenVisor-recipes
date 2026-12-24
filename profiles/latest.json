@@ -1,8 +1,8 @@
 {
   "schema_version": "1",
-  "generated_at": "2026-12-23T06:17:41.661845+00:00",
+  "generated_at": "2026-12-24T06:17:54.767165+00:00",
   "vllm_version": "0.35.0",
-  "vllm_recipes_sha": "1e37ee6",
+  "vllm_recipes_sha": "d1cfd49",
   "accelerator_brands": {
     "h100": "nvidia",
     "h200": "nvidia",
@@ -53,6 +53,7 @@
     "ascend_950dt_8x": "huawei",
     "ascend_950pr_8x": "huawei",
     "bw1100": "hygon",
+    "bw1100_144gb": "hygon",
     "bw1100_8x": "hygon",
     "810e": "zhenwu",
     "m890": "zhenwu",
@@ -67884,6 +67885,7 @@
       ]
     },
     "bw1100": {},
+    "bw1100_144gb": {},
     "bw1100_8x": {},
     "810e": {},
     "m890": {},
